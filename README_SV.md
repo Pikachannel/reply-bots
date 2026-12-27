@@ -1,10 +1,8 @@
 # Bluesky-svarsbotar
 <p align="left">
   <a href="README.md"><img src="https://img.shields.io/badge/Language-English-blue?style=flat-square" alt="English"></a>
-</p>
-
-<p align="left">
   <a href="README_DE.md"><img src="https://img.shields.io/badge/Sprache-Deutsch-blue?style=flat-square" alt="Deutsch"></a>
+  <a href="README_PL.md"><img src="https://img.shields.io/badge/J%C4%99zyk-Polski-blue?style=flat-square" alt="Polski"></a>
 </p>
 
 ## Översikt
