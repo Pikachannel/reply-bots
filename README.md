@@ -2,9 +2,8 @@
 
 <p align="left">
   <a href="README_SV.md"><img src="https://img.shields.io/badge/Språk-Svenska-blue?style=flat-square" alt="Svenska"></a>
-</p>
-<p align="left">
   <a href="README_DE.md"><img src="https://img.shields.io/badge/Sprache-Deutsch-blue?style=flat-square" alt="Deutsch"></a>
+  <a href="README_PL.md"><img src="https://img.shields.io/badge/J%C4%99zyk-Polski-blue?style=flat-square" alt="Polski"></a>
 </p>
 
 ## Overview
