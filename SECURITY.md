@@ -4,7 +4,7 @@
 
 This project does not currently have a guaranteed release schedule.
 
-Security fixes will be applied to the most recent release. Forks of this project may not receive security updates.
+Security fixes will be applied to the latest release. Forks of this project may not receive security updates.
 
 ## Reporting a Vulnerability
 
@@ -19,9 +19,10 @@ This includes, but is not limited to, vulnerabilities that could:
 **Please do not disclose vulnerabilities publicly until they have been investigated and, where possible, fixed.**
 
 Please report the vulnerability through either:
-- [GitHub Security Advisories](https://github.com/Pikachannel/reply-bots/security/advisories/new)
-- Email: pikachannel.dev@gmail.com
+- **GitHub:** [Security Advisories](https://github.com/Pikachannel/reply-bots/security/advisories/new)
+- **Email:** pikachannel.dev@gmail.com
   - Subject: `[SECURITY] Brief description of the vulnerability`
+- **Discord:** Open a private security ticket through the [Discord server](https://discord.gg/4aQgmWHs28).
 
 When reporting a vulnerability, please include as much of the following information as possible:
 - A description of the vulnerability.

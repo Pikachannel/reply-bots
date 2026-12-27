@@ -8,10 +8,11 @@ from atproto.exceptions import NetworkError
 
 # -------- DmWorker Class --------
 class DmWorker:
-    def __init__(self, bots: dict, command_manager: Any, account_dids: list, check_interval: int = 300) -> None:
+    def __init__(self, bots: dict, command_manager: Any, account_dids: list, followers_set: dict, check_interval: int = 300) -> None:
         self.bots = bots
         self.command_manager = command_manager
         self.account_dids = account_dids
+        self.followers_set = followers_set
         self.check_interval = check_interval
         self.stop_event = asyncio.Event()
         self.pending_messages = 0
@@ -48,7 +49,7 @@ class DmWorker:
 
         for attempt in range(attempts):
             try:
-                return await asyncio.to_thread(dm.list_convos, models.ChatBskyConvoListConvos.Params(read_state="unread"))
+                return await asyncio.to_thread(dm.list_convos)
             
             except Exception as e:
                 # -- Get status code
@@ -89,8 +90,22 @@ class DmWorker:
                 continue
 
             for convo in convo_list.convos:
+                # -- Get the conversation info
+                is_group_chat = len(convo.members) > 2
+                members = [member.did for member in convo.members if member.did != account_did]
+
+                if is_group_chat or members[0] not in self.followers_set[account_did]:
+                    try:
+                        await asyncio.to_thread(dm.leave_convo, models.ChatBskyConvoLeaveConvo.Data(
+                            convo_id=convo.id
+                        ))
+                    except Exception as e:
+                       logger.error(f"[DM Worker] Error leaving conversation: {type(e).__name__} {e}")
+                    continue
+                        
+
                 if self.stop_event.is_set():
-                    return
+                    return          
                 if convo.unread_count == 0:
                     continue
 

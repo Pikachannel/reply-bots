@@ -13,6 +13,7 @@ from src.tone import ToneAnalysis
 from src.shutdown import shutdown_signals
 from src.definitions import STOP, ConfigError, AuthenticationError, NetworkError, UnknownError, RateLimitedError, APIError
 from src.logging import logger, setup_logger, validate_logs
+from src.delete_settings import DeleteSettings
 import asyncio
 import os
 import json
@@ -153,7 +154,7 @@ async def run() -> None:
         # -- Setup classes
         ws = Websocket()
         command_manager = CommandManager(user_data, json_queue, setting_replies)
-        dm_worker = DmWorker(bots, command_manager, account_dids)
+        dm_worker = DmWorker(bots, command_manager, account_dids, followers_set)
         tone_analysis = ToneAnalysis(keyword_list)
 
         filters = Filters(bots[account_dids[0]]["client"], tone_analysis)
@@ -171,7 +172,7 @@ async def run() -> None:
         # -- Start per bot queues and workers
         for i in range(len(account_dids)):
             queues.append(asyncio.Queue(maxsize=300))
-            workers.append(asyncio.create_task(refresh_followers(bots[account_dids[i]]["client"], followers_set[account_dids[i]], account_dids[i])))
+            workers.append(asyncio.create_task(refresh_followers(bots[account_dids[i]]["client"], followers_set[account_dids[i]], account_dids[i], command_manager, user_data)))
             workers.append(asyncio.create_task(worker(bots[account_dids[i]]["client"], queues[i], followers_set[account_dids[i]], account_dids[i], messages, user_data, post_manager)))
 
         # -- Setup websocket connection to the bsky jetstream
