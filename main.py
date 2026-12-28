@@ -13,7 +13,6 @@ from src.tone import ToneAnalysis
 from src.shutdown import shutdown_signals
 from src.definitions import STOP, ConfigError, AuthenticationError, NetworkError, UnknownError, RateLimitedError, APIError
 from src.logging import logger, setup_logger, validate_logs
-from src.delete_settings import DeleteSettings
 import asyncio
 import os
 import json

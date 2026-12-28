@@ -73,7 +73,6 @@ This information is collected whether you are following or not, as it is needed 
 - **Reply status.** Whether the post is a reply.
 - **Post labels.** Moderation labels (given by Bluesky moderation) and self-applied content labels.
 
-
 ## How we use your information
 
 Under certain data protection laws such as UK GDPR, we must have a "legal basis" to process personal information. We rely on different legal bases to process your information. For each reason, we describe how we process your information and the purpose for processing it.
@@ -94,7 +93,6 @@ We rely on our legitimate interests in operating, maintaining, personalising, mo
 - **Handling data protection requests.** We process your account identifier and contact details to respond to data protection rights requests and data protection complaints under the UK GDPR and DPA 2018.
 - **Complying with legal requirements.** We may retain or disclose information where necessary to comply with UK law, valid court orders, or lawful requests from public authorities.
 
-
 ## How we disclose your information
 
 ### 1. What we do
@@ -110,13 +108,11 @@ We rely on our legitimate interests in operating, maintaining, personalising, mo
 - **Share information for advertising.** We do not share your information with third parties for advertising purposes.
 - **Train AI models.** We do not use your information to train AI models.
 
-
 ### 3. International data transfers
 
 Bluesky and our hosting provider (Cybrancee) may process personal data in the United States (where Bluesky is based), the United Kingdom (where our service is hosted), and elsewhere, as both operate globally.
 
 Where personal data is transferred outside of the United Kingdom to a country that has not been recognised as providing an adequate level of protection, we rely on appropriate safeguards made available by Bluesky and our hosting provider in accordance with applicable UK data protection law.
-
 
 ## Data retention
 
@@ -130,10 +126,8 @@ Where personal data is transferred outside of the United Kingdom to a country th
 ### 2. Persistently retained
 
 - **Account identifier and settings.** Configured settings are stored against your account identifier until you change or delete them, or until you unfollow or block the bots. When you unfollow or block, your settings are scheduled for deletion after one hour (they may be deleted sooner if the service restarts). If you follow again before deletion, the deletion is cancelled.
-- **Direct messages (on Bluesky).** Direct message content remains in the Bluesky conversation while you are following. If you unfollow or block, the bot leaves the conversation, removing it from the bot's conversation list. Bluesky keeps the conversation open for you until you delete it, and all messages sent remain in the conversation if you decide to reopen it and send another message.
+- **Direct messages (on Bluesky).** Direct message content remains in the Bluesky conversation while you are following the bot. If you unfollow or block, the bot leaves the conversation within 24 hours, removing it from the bot's conversation list. Bluesky keeps the conversation open for you until you delete it, and all messages sent remain in the conversation for you if you do not leave.
 - **Replies (on Bluesky).** Replies the bots have posted under your posts remain on Bluesky until they are deleted. You can have an individual reply deleted by replying to it with "delete", or by contacting us. Other services on the AT Protocol may retain copies after deletion.
-
-
 
 ## Your rights
 
@@ -154,16 +148,13 @@ If you wish to exercise your rights or make a complaint, please contact us using
 - We will investigate without excessive delay.
 - We will keep you informed of progress and explain the outcome.
 
-
 ## Children
 
 Bluesky requires users to be at least 13 years old, as outlined in its terms of service. We do not knowingly process information about anyone under that age. If you believe we have processed information about someone under the minimum age, please contact us.
 
-
 ## Changes to this policy
 
 We may update this Privacy Policy to reflect changes to the service or legal requirements. When we do, the "Last updated" date at the top of this page will be updated, and the changes will be announced on Bluesky.
-
 
 ## Contact
 

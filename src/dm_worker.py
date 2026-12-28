@@ -16,15 +16,29 @@ class DmWorker:
         self.check_interval = check_interval
         self.stop_event = asyncio.Event()
         self.pending_messages = 0
+        self.first_check = True
     
     # -------------
     # -- Start the DM Worker
     async def start(self) -> None:
         logger.info("[DM Worker] Starting DM worker")
 
+        # -- Cleanup DM inbox every 24 hours (5 minutes after startup)
+        cleanup_threshold = 86400 / self.check_interval
+        count = cleanup_threshold - 2
+
         while not self.stop_event.is_set():
             try:
                 await self.check_dms()
+
+                self.first_check = False
+
+                # -- Check if conversations should be cleaned
+                count += 1
+                if count >= cleanup_threshold:
+                    await self.leave_conversations()
+                    count = 0
+
             except Exception as e:
                 logger.error(f"[DM Worker] Error: {type(e).__name__} {e}")
 
@@ -90,33 +104,27 @@ class DmWorker:
                 continue
 
             for convo in convo_list.convos:
-                # -- Get the conversation info
-                is_group_chat = len(convo.members) > 2
-                members = [member.did for member in convo.members if member.did != account_did]
+                
+                # -- Check if the conversation should be left
+                if not self.first_check:
+                    is_group_chat = len(convo.members) > 2
+                    members = [member.did for member in convo.members if member.did != account_did]
 
-                if is_group_chat or members[0] not in self.followers_set[account_did]:
-                    try:
-                        await asyncio.to_thread(dm.leave_convo, models.ChatBskyConvoLeaveConvo.Data(
-                            convo_id=convo.id
-                        ))
-                    except Exception as e:
-                       logger.error(f"[DM Worker] Error leaving conversation: {type(e).__name__} {e}")
-                    continue
-                        
+                    if is_group_chat or members[0] not in self.followers_set[account_did]:
+                        try:
+                            await asyncio.to_thread(dm.leave_convo, models.ChatBskyConvoLeaveConvo.Data(convo_id=convo.id))
+                        except Exception as e:
+                            logger.error(f"[DM Worker] Error leaving conversation: {type(e).__name__} {e}")
+                        continue                        
 
                 if self.stop_event.is_set():
                     return          
                 if convo.unread_count == 0:
                     continue
 
+                # -- Get the conversation info
                 try:
-                    messages_response = await asyncio.to_thread(
-                        dm.get_messages,
-                        models.ChatBskyConvoGetMessages.Params(
-                            convo_id=convo.id,
-                            limit=10
-                        )
-                    )
+                    messages_response = await asyncio.to_thread(dm.get_messages, models.ChatBskyConvoGetMessages.Params(convo_id=convo.id, limit=10))
 
                     messages = messages_response.messages
                     last_bot_message_index = -1
@@ -222,3 +230,50 @@ class DmWorker:
                     
                 except Exception as e:
                     logger.error(f"[DM Worker] Unexpected conversation processing error: {type(e).__name__} {e}")
+
+    # -------------
+    # -- Leave DM conversations of users who aren't following
+    async def leave_conversations(self) -> None:
+        if self.first_check:
+            return
+
+        logger.info("[DM Worker] Clearing conversations...")
+
+        # -- Run for each bot
+        for account_did in self.account_dids:
+            if self.stop_event.is_set():
+                return
+            followers = self.followers_set.get(account_did)
+            if not followers:
+                continue  
+
+            try:
+                client = self.bots[account_did]["client"]
+                dm = client.with_bsky_chat_proxy().chat.bsky.convo
+                cursor = None
+
+                # -- Loop through all conversations
+                while True:
+                    if self.stop_event.is_set():
+                        return
+
+                    params = models.ChatBskyConvoListConvos.Params(limit=100, cursor=cursor)
+                    response = await asyncio.to_thread(dm.list_convos, params)
+
+                    for convo in response.convos:
+                        is_group_chat = len(convo.members) > 2
+                        members = [m.did for m in convo.members if m.did != account_did]
+
+                        # -- Leave conversation
+                        if is_group_chat or not members or members[0] not in followers:
+                            try:
+                                await asyncio.to_thread(dm.leave_convo, models.ChatBskyConvoLeaveConvo.Data(convo_id=convo.id))
+                            except Exception as e:
+                                logger.error(f"[DM Worker] Failed to leave convo {convo.id}: {type(e).__name__} {e}")
+
+                    cursor = response.cursor
+                    if not cursor:
+                        break
+
+            except Exception as e:
+                logger.error(f"[DM Worker] Cleanup error for {account_did}: {type(e).__name__} {e}")
