@@ -117,31 +117,13 @@ För att se dina nuvarande inställningar:
 2. Vänta tills botten svarar **innan** du skickar ett nytt medelande.
    - Svarstid kan ta up till ett par till 5 minuter.
 
-
 ## Integritetspolicy
 
-### Datainsamling, användning, lagring och säkerhet
-Botarna samlar in och använder följande data:
-
-**Inlägg från följare:**
-   - Innehåll och metadata för inlägg från konton som följer boten. 
-   - Information om inlägg **sparas aldrig permanent** utan lagras endast tillfälligt i botens cacheminne.
-
-**Användarmetadata:**
-   - Offentligt tillgänglig information, såsom användarnamn och profiluppgifter. 
-   - Den enda information som sparas är användarens DID (en typ av användar-ID på Bluesky).
-
-**Användarinställningar:**
-   - Inställningar som användaren själv har konfigurerat, till exempel smeknamn. 
-   - Denna information lagras **kopplad till användarens DID**.
-
-**Säkerhet och användning:**
-   - Ingen data delas med tredje part.
-   - Ingen data används av en AI-modell.
+`//⚠️Needs translation`
+You can view the full Privacy Policy here: [PRIVACY.md](PRIVACY.md)
 
 ### Borttagning av data
 Om du vill att dina uppgifter ska tas bort från boten finns det två alternativ:
-
 
 **Automatisk borttagning:**
 1. Skicka ett direktmeddelande till boten med följande innehåll:
@@ -152,6 +134,7 @@ Om du vill att dina uppgifter ska tas bort från boten finns det två alternativ
 
 **Manuell borttagning:**
 1. Kontakta Pikachannel via:
+   - Discord: [discord.gg/4aQgmWHs28](https://discord.gg/4aQgmWHs28)
    - Bluesky: [pikachannel.xyz](https://bsky.app/profile/pikachannel.xyz)
    - E-post: pikachannel.dev@gmail.com
 2. Invänta bekräftelse på att dina uppgifter har tagits bort från botens lagring.

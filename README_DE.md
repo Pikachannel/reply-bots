@@ -142,25 +142,8 @@ Um alle deine Einstellungen zu sehen:
 
 ## Datenschutzrichtlinie
 
-### Rahmen der Datenerfassung, Nutzung, Speicherung und Sicherheit
-Der Bot sammelt und nutzt die folgenden Daten:
-
-**Posts der Follower:**
-- Der Inhalt und Metadaten der Posts, veröffentlicht von Accounts, die dem Bot folgen.
-- Informationen von gesammelten Posts werden nicht permanent gespeichert und 
-werden nur temporär im Cache des Bots gespeichert.
-
- **Nutzer Metadaten:**
-- Nur öffentlich findbaren Informationen wie Nutzernamen und Profildetails.
-- Nur die DID (Bluesky-Account-gebundene ID) wird gespeichert.
-
-**Nutzer Einstellungen**
-- Einstellungen, die vom Nutzer geändert wurden, z.B. Spitznamen.
-- Diese Informationen werden gegen die DID des Nutzers gespeichert.
-
-**Sicherheit und Nutzung**
-- Keine Daten werden mit Dritten geteilt.
-- Keine Daten werden von KI-Modellen genutzt.
+`//⚠️Needs translation`
+You can view the full Privacy Policy here: [PRIVACY.md](PRIVACY.md)
 
 ### Löschen von Nutzerdaten
 Gesammelte Daten können mit den folgenden Methoden gelöscht werden:
@@ -173,10 +156,11 @@ Gesammelte Daten können mit den folgenden Methoden gelöscht werden:
    - Eine Antwort kann bis zu 5 Minuten dauern.     
    
  **Manueller Löschvorgang**
- 1. Kontaktiere Pikachannel über eine der folgenden:
+1. Kontaktiere Pikachannel über eine der folgenden:
+    - Discord: [discord.gg/4aQgmWHs28](https://discord.gg/4aQgmWHs28)
     - Bluesky: [pikachannel.xyz](https://bsky.app/profile/pikachannel.xyz)
     - E-Mail:   pikachannel.dev@gmail.com  
- 2. Warte auf die Bestätigung, dass deine Daten aus dem Speicher des Bots gelöscht wurden.
+2. Warte auf die Bestätigung, dass deine Daten aus dem Speicher des Bots gelöscht wurden.
 
 ## Lizenz
 

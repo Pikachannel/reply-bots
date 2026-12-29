@@ -141,24 +141,7 @@ To view all your settings:
 
 ## Privacy Policy
 
-### Data Collection, Usage, Retention, and Security
-The bots collect and make use of the following data:
-
-**Follower Posts:**  
-  - The content and metadata of posts from accounts following the bot.  
-  - Post information is **never permanently retained** and is only stored temporarily in the bot's cache.
-
-**User Metadata:**  
-  - Publicly accessible information such as usernames and profile details.  
-  - The only information stored is the user DID (a form of user ID in Bluesky).
-
-**User Settings:**  
-  - Settings configured by the user, such as nicknames.
-  - This information is stored **against the user's DID**.
-
-**Security and Usage:**  
-- None of the data is shared with third parties.  
-- None of the data is used by an AI model.
+You can view the full Privacy Policy here: [PRIVACY.md](PRIVACY.md)
 
 ### Data Deletion
 If you would like your data deleted from the bot, there are two options:
@@ -171,10 +154,11 @@ If you would like your data deleted from the bot, there are two options:
    - Responses may take up to 5 minutes.
 
 **Manual Deletion:**  
-  1. Contact Pikachannel via:  
-     - Bluesky: [pikachannel.xyz](https://bsky.app/profile/pikachannel.xyz)  
-     - Email: pikachannel.dev@gmail.com  
-  2. Await confirmation that your data has been deleted from the bot's storage.
+1. Contact Pikachannel via:  
+   - Discord: [discord.gg/4aQgmWHs28](https://discord.gg/4aQgmWHs28)
+   - Bluesky: [pikachannel.xyz](https://bsky.app/profile/pikachannel.xyz)  
+   - Email: pikachannel.dev@gmail.com  
+2. Await confirmation that your data has been deleted from the bot's storage.
 
 ## License
 This repository is open source and released using the MIT License.

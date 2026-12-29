@@ -1,3 +1,18 @@
+## [Unreleased] -
+
+### Added
+
+- Added a full Privacy Policy detailing how user data is processed.
+- Added Discord as a contact method.
+- Added a system for the bots to leave DM conversations when a user unfollows or blocks the bot.
+- Added a system to automatically leave all group chats.
+- Added a system to delete users' settings data when they unfollow or block the bot, either on startup or after one hour.
+
+### Changed
+
+- Updated all README files to include the latest Privacy Policy information.
+
+
 ## [0.18.4] - 2026-11-21
 
 ### Added
