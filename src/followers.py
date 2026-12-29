@@ -87,5 +87,6 @@ async def delete_settings(deletion_events: dict, account_did: str, followers_set
 
         # -- Delete if the it's been an hour
         if now >= deletion_time:
-            await command_manager.delete_settings(did, None, account_did)
-            del deletion_events[did]
+            success, _ = await command_manager.delete_settings(did, None, account_did)
+            if success:
+                del deletion_events[did]

@@ -119,14 +119,14 @@ Where personal data is transferred outside of the United Kingdom to a country th
 ### 1. Temporarily retained
 
 - **Jetstream events.** Jetstream events are retained for as long as they are being processed in memory.
-- **Account metadata.** Account metadata, such as account identifiers, names, and moderation labels, are cached for up to an hour. Your account identifier will be stored longer if you have saved settings.
+- **Account metadata.** Account metadata, such as display names, handles, and moderation labels, is cached for up to an hour. Account identifiers are cached for as long as you are following, and for up to an hour after you stop following or block the bot. Your account identifier may be retained longer if you have saved settings.
 - **Post metadata.** Post metadata is retained only while being processed in memory.
 - **Direct messages (in memory).** Direct message content is processed in memory to execute your commands and is not stored in our database.
 
 ### 2. Persistently retained
 
 - **Account identifier and settings.** Configured settings are stored against your account identifier until you change or delete them, or until you unfollow or block the bots. When you unfollow or block, your settings are scheduled for deletion after one hour (they may be deleted sooner if the service restarts). If you follow again before deletion, the deletion is cancelled.
-- **Direct messages (on Bluesky).** Direct message content remains in the Bluesky conversation while you are following the bot. If you unfollow or block, the bot leaves the conversation within 24 hours, removing it from the bot's conversation list. Bluesky keeps the conversation open for you until you delete it, and all messages sent remain in the conversation for you if you do not leave.
+- **Direct messages (on Bluesky).** Direct message content remains in the Bluesky conversation while you are following the bot. It may be processed for up to 15 minutes after you unfollow or block the bot. If you unfollow or block the bot, it leaves the conversation within 24 hours, removing it from the bot's conversation list. Bluesky keeps the conversation open for you until you delete it, and all messages sent remain in the conversation for you if you do not leave
 - **Replies (on Bluesky).** Replies the bots have posted under your posts remain on Bluesky until they are deleted. You can have an individual reply deleted by replying to it with "delete", or by contacting us. Other services on the AT Protocol may retain copies after deletion.
 
 ## Your rights

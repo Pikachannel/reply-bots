@@ -17,6 +17,8 @@ class CommandManager:
             for code, name in translations.items():
                 self.language_map[name.lower()] = code
 
+    # -------- Helpers --------
+
     # -------------
     # -- To float
     # Converts a string to a float
@@ -61,6 +63,9 @@ class CommandManager:
 
         # -- Return reply
         return True, self.get_reply("remove", lang, setting=setting)
+
+
+    # -------- User Commands --------
 
     # -------------
     # -- Nickname
@@ -468,3 +473,4 @@ class CommandManager:
 
         # -- Return reply
         return True, text, facet
+    
