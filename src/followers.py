@@ -44,7 +44,9 @@ async def refresh_followers(client: Client, followers_set: set, account_did: str
                 # -- Delete settings belonging to non-followers
                 for did in set(user_data.get(account_did, {})):
                     if did not in follower_dids:
-                        await command_manager.delete_settings(did, None, account_did)
+                        success, _ = await command_manager.delete_settings(did, None, account_did)
+                        if not success:
+                            deletion_events[did] = time.time()
 
                 initial_refresh = False
 
