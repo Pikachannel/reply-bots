@@ -120,7 +120,10 @@ För att se dina nuvarande inställningar:
 ## Integritetspolicy
 
 `//⚠️Needs translation`
+
 You can view the full Privacy Policy here: [PRIVACY.md](PRIVACY.md)
+
+*Currently, the Privacy Policy is only available in English.*
 
 ### Borttagning av data
 Om du vill att dina uppgifter ska tas bort från boten finns det två alternativ:

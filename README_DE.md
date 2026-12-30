@@ -143,7 +143,10 @@ Um alle deine Einstellungen zu sehen:
 ## Datenschutzrichtlinie
 
 `//⚠️Needs translation`
+
 You can view the full Privacy Policy here: [PRIVACY.md](PRIVACY.md)
+
+*Currently, the Privacy Policy is only available in English.*
 
 ### Löschen von Nutzerdaten
 Gesammelte Daten können mit den folgenden Methoden gelöscht werden:
