@@ -145,7 +145,7 @@ Użytkownikom przysługują poniższe prawa ze względu na ustawy UK GDPR and DP
 - **Prawo do przenoszenia danych.** Jeżeli ma to zastosowanie, użytkownik ma prawo poprosić o dane przechowywanej konfiguarcji w formacie ustrukturyzowanym i do odczytu maszynowego.
 - **Prawo do skargi.** Użytkownik ma prawo złożyć do nas skargę bezpośrednio. Skargę też można złożyć do [ICO (Information Commissioner's Office)](https://ico.org.uk) w dowolnym momencie, bez potrzeby wcześniejszego z nami kontaktu. Jeżeli to możliwe, można złożyć skargę lokalnemu organowi nadzorującego ochronę danych, np. [Urzędowi Ochrony Danych Osobowych (UODO)](https://uodo.gov.pl) w Polsce.
 
-W celu wykorzystania swoich praw lub złożenia skargi, prosimy się z nami skontaktować za pomocą szczegółów w sekcji [Kontact](#kontakt).
+W celu wykorzystania swoich praw lub złożenia skargi, prosimy się z nami skontaktować za pomocą szczegółów w sekcji [Kontakt](#kontakt).
 
 **Co się stanie po złożeniu skargi?**
 - Zwrócimy na nią uwagę w ciągu 30 dni od jej otrzymania.
