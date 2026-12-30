@@ -140,25 +140,7 @@ Aby zobaczyć wszystkie ustawienia:
    - Odpowiedzi mogą zająć do 5 minut.
 
 ## Polityka prywatności
-
-### Zbieranie, wykorzystanie, przechowywanie i bezpieczeństwo danych
-Boty zbierają i korzystają z poniższych danych:
-
-**Posty obserwujących:**  
-  - Treść i metadane postów pochodzących z kont obserwujących bota.  
-  - Informacje o postach **nigdy nie są przechowywane permanentnie** i przetrzymywane są wyłącznie tymczasowo w pamięci podręcznej bota.
-
-**Metadane użytkownika:**  
-  - Informacje dostępne publicznie, jak np. nazwy użytkownika oraz detale profilowe.  
-  - Jedyną informacją przechowywaną jest DID użytkownika (forma identyfikatora użytkowników na Bluesky).
-
-**Ustawnienia użytkownika:**  
-  - Ustawnienia skonfigurowane przez użytkownika, jak np. nicki.
-  - Informacja o nich przechowywana jest **razem z DID**.
-
-**Ochrona i użycie:**  
-- Żadne z danych nie są dzielone z osobami trzecimi.  
-- Żadne z danych nie są wykorzystywane przez modele AI.
+Przejrzyj politykę prywatności w całości tu: [PRIVACY_PL.md](PRIVACY_PL.md)
 
 ### Usunięcie danych
 Jeżeli życzysz o usunięcie danych z bota, są dwie opcje:
@@ -172,7 +154,8 @@ Jeżeli życzysz o usunięcie danych z bota, są dwie opcje:
 
 **Usunięcie ręczne:**  
   1. Skontaktuj się z Pikachannel przez:  
-     - Bluesky: [pikachannel.xyz](https://bsky.app/profile/pikachannel.xyz)  
+     - Bluesky: [pikachannel.xyz](https://bsky.app/profile/pikachannel.xyz)
+     - Discord: [discord.gg/4aQgmWHs28](https://discord.gg/4aQgmWHs28)
      - Email: pikachannel.dev@gmail.com  
   2. Poczekaj na potwierdzenie, że twoje dane zostały usunięte z pamięci bota.
 
